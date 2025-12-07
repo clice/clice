@@ -65,7 +65,7 @@ Gosto de aprender de forma prática, criando pequenos projetos para evolução c
 ## Onde me encontrar
 
 - **Email:** clice.bbr@gmail.com
-- **LinkedIn:** [seu-link](https://www.linkedin.com/in/cliceromao)
+- **LinkedIn:** [Clice Romão](https://www.linkedin.com/in/cliceromao)
 
 ---
 
@@ -107,7 +107,7 @@ I love practicing through small but meaningful projects to gradually build a str
 ## Contact  
 
 - **Email:** clice.bbr@gmail.com
-- **LinkedIn:** [seu-link](https://www.linkedin.com/in/cliceromao)
+- **LinkedIn:** [Clice Romão](https://www.linkedin.com/in/cliceromao)
 
 
 <!--
