@@ -1,126 +1,58 @@
-<!-- Navegação de idiomas -->
-<p align="center">
-  <a href="#-sobre-mim-—-português">🇧🇷 Português</a> • 
-  <a href="#-about-me-—-english">🇬🇧 English</a>
+<div align="right">
+  <a href="./README.pt-BR.md">🇧🇷 Português</a>
+</div>
+
+# Hi, I'm Clice Romão
+
+**Data & Python · Applied AI · Computer Vision**
+
+I hold a degree in **Systems Analysis and Development** and I am currently studying **Computer Science**. My professional focus is moving toward **Data Analytics**, **Data Engineering**, **Python and FastAPI systems**, and **Applied Artificial Intelligence**.
+
+I have also developed academic work in **Computer Vision for medical imaging**, integrating image-classification models into a web application through the ClinicAI project.
+
+## Current focus
+
+- **Data Analytics & Data Engineering** — analysis, data quality, organization, and data workflows;
+- **Python & FastAPI** — APIs, backend services, and application integration;
+- **Applied AI & LLM** — gradual study and development of AI applications and language-model-based solutions;
+- **Computer Vision** — image classification, explainability, and research applied to medical imaging.
+
+Tools such as **Docker**, automated testing, CI/CD, and security practices are part of the engineering process used across projects rather than separate professional focus areas.
+
+## Selected projects
+
+### [ClinicAI](https://github.com/clice/tcc-project-clinicai)
+
+Academic prototype of a web system for clinical management and computer-assisted analysis of gastrointestinal images.
+
+- architecture built with **FastAPI**, **PostgreSQL**, **React**, and **Docker**;
+- AI service using **PyTorch** for binary classification of gastrointestinal images;
+- experimental reproduction of an **Ensemble Stacking** approach using ResNet-50, EfficientNet-B4, and PVTv2-B2;
+- **Grad-CAM** activation maps to support result interpretation;
+- authentication, role-based access control, and integration across application modules.
+
+> Completed within the academic scope of an undergraduate thesis. It does not represent a production deployment or clinical validation.
+
+### [To-Do API](https://github.com/clice/todo-api) — in development
+
+Task-management API built with **FastAPI**, **PostgreSQL**, **SQLAlchemy**, and **Alembic**.
+
+The project currently includes data modeling and JWT authentication and is being extended with the remaining application flows, broader test coverage, documentation, and deployment.
+
+## Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
----
+**Also used:** SQLAlchemy · Alembic · scikit-learn · OpenCV · pytest · Git/GitHub
 
-# Olá, eu sou a Clice!
+## Contact
 
-Sou formada em **Análise e Desenvolvimento de Sistemas**, estudante de **Ciência da Computação** e atualmente estou explorando áreas como **Backend**, **QA**, **Segurança da Informação**, **DevOps** e **Análise de Dados**.
-
-Gosto de aprender de forma prática, criando pequenos projetos para evolução contínua.
-
----
-
-## Tecnologias & Interesses
-
-- **Linguagens:** Python, C  
-- **Áreas de interesse:** Backend · QA · Data Analytics · Segurança · DevOps  
-<!-- - **Ferramentas:** Git, GitHub, VS Code, WSL, Linux, Docker (iniciante), Bash -->
-
----
-
-## O que estou estudando agora
-
-[Repositório de projetos de aprendizado](https://github.com/clice/learning-projects)
-
-- Desenvolvimento Backend com Python  
-- Testes de Software (QA)  
-- Fundamentos de Segurança da Informação  
-- Introdução a DevOps (Linux, Docker, CI/CD)  
-- Data Analytics (Pandas, Kaggle)
-
----
-
-## ⭐ Projetos em Destaque
-
-*(Links em breve)*
-
-<!-- **(Alguns ainda em desenvolvimento enquanto monto meu portfólio!)**
-
-- 🧮 **Mini Calculadora em Python**  
-  Projeto para treinar lógica, funções e estruturação de pequenos scripts.  
-  👉 *Em breve*
-
-- 🔐 **Fundamentos de Segurança — Cheatsheet**  
-  Resumos, exercícios e pequenos scripts.  
-  👉 *Em breve*
-
-- 🧪 **Testes Automatizados (QA)**  
-  Testes unitários + testes básicos de API.  
-  👉 *Em breve*
-
-- 🛠️ **Mini API Backend (Python + Flask/FastAPI)**  
-  Primeira API do meu portfólio.  
-  👉 *Em breve*
-
-- 📊 **Análise de Dados com Kaggle**  
-  Exploratory Data Analysis + gráficos + insights.  
-  👉 *Em breve*
--->
----
-
-## Onde me encontrar
-
+- **LinkedIn:** [linkedin.com/in/cliceromao](https://www.linkedin.com/in/cliceromao/)
 - **Email:** clice.bbr@gmail.com
-- **LinkedIn:** [Clice Romão](https://www.linkedin.com/in/cliceromao)
-
----
-
-# About Me — English
-
-Hi! I'm **Clice**, a Brazilian tech student passionate about backend development, software testing, cybersecurity, DevOps and data analytics.
-
-I'm a graduate in **System Analysis and Development** and currently studying **Computer Science**.  
-I love practicing through small but meaningful projects to gradually build a strong and versatile portfolio.
-
----
-
-## Tech Stack & Interests
-
-- **Languages:** Python, C  
-- **Areas:** Backend · QA · Security · DevOps · Data Analytics  
-<!-- - **Tools:** Git, GitHub, VS Code, WSL, Linux, Docker (beginner), Bash -->
-
----
-
-## 📚 Currently Learning
-
-[Repository of learning projects](https://github.com/clice/learning-projects)
-
-- Backend development with Python  
-- Software testing (unit & API)  
-- Security fundamentals  
-- DevOps basics  
-- Data analysis with Pandas & Kaggle  
-
----
-
-## ⭐ Featured Projects
-
-*(Links coming soon as I build the portfolio.)*
-
----
-
-## Contact  
-
-- **Email:** clice.bbr@gmail.com
-- **LinkedIn:** [Clice Romão](https://www.linkedin.com/in/cliceromao)
-
-
-<!--
-**clice/clice** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
