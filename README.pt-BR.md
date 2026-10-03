@@ -33,12 +33,6 @@ Protótipo acadêmico de sistema web para gerenciamento clínico e apoio à aná
 
 > Projeto concluído dentro do escopo acadêmico do Trabalho de Conclusão de Curso. Não representa implantação em produção nem validação clínica.
 
-### [To-Do API](https://github.com/clice/todo-api) — em desenvolvimento
-
-API de gerenciamento de tarefas construída com **FastAPI**, **PostgreSQL**, **SQLAlchemy** e **Alembic**.
-
-O projeto já possui modelagem de dados e autenticação JWT e continua em evolução para incluir os demais fluxos da aplicação, cobertura de testes, documentação e deploy.
-
 ## Tecnologias
 
 <p>
