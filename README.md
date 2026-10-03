@@ -33,12 +33,6 @@ Academic prototype of a web system for clinical management and computer-assisted
 
 > Completed within the academic scope of an undergraduate thesis. It does not represent a production deployment or clinical validation.
 
-### [To-Do API](https://github.com/clice/todo-api) — in development
-
-Task-management API built with **FastAPI**, **PostgreSQL**, **SQLAlchemy**, and **Alembic**.
-
-The project currently includes data modeling and JWT authentication and is being extended with the remaining application flows, broader test coverage, documentation, and deployment.
-
 ## Technologies
 
 <p>
