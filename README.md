@@ -4,47 +4,56 @@
 
 # Hi, I'm Clice Romão
 
-**Data & Python · Applied AI · Computer Vision**
+**Software Development · Python Backend · Data Engineering**
 
-I hold a degree in **Systems Analysis and Development** and I am currently studying **Computer Science**. My professional focus is moving toward **Data Analytics**, **Data Engineering**, **Python and FastAPI systems**, and **Applied Artificial Intelligence**.
+I hold a degree in Systems Analysis and Development and am currently completing my degree in Computer Science at the Federal University of Cariri (UFCA), Brazil.
 
-I have also developed academic work in **Computer Vision for medical imaging**, integrating image-classification models into a web application through the ClinicAI project.
+My current focus is backend development with Python, relational databases, and software engineering practices. I am also expanding my skills in data engineering through structured study and hands-on projects.
 
 ## Current focus
 
-- **Data Analytics & Data Engineering** — analysis, data quality, organization, and data workflows;
-- **Python & FastAPI** — APIs, backend services, and application integration;
-- **Applied AI & LLM** — gradual study and development of AI applications and language-model-based solutions;
-- **Computer Vision** — image classification, explainability, and research applied to medical imaging.
-
-Tools such as **Docker**, automated testing, CI/CD, and security practices are part of the engineering process used across projects rather than separate professional focus areas.
+- **Backend development:** Python, Django, FastAPI, REST APIs, and system integration.
+- **Databases:** SQL, PostgreSQL, relational data modeling, and transactions.
+- **Software engineering:** software design, automated testing, version control, documentation, and reproducible development environments.
+- **Data engineering:** data processing, data quality, and the development of data pipelines.
 
 ## Selected projects
 
+### [Image Dataset Audit Tool](https://github.com/clice/image-dataset-audit-tool)
+
+*In development*
+
+A Python command-line tool designed to audit image classification datasets before downstream analysis and computer vision workflows. Its scope includes dataset structure, image integrity, class distribution, image characteristics, and reproducible reporting, without modifying the original dataset.
+
 ### [ClinicAI](https://github.com/clice/tcc-project-clinicai)
 
-Academic prototype of a web system for clinical management and computer-assisted analysis of gastrointestinal images.
+*Completed undergraduate thesis project · Archived*
 
-- architecture built with **FastAPI**, **PostgreSQL**, **React**, and **Docker**;
-- AI service using **PyTorch** for binary classification of gastrointestinal images;
-- experimental reproduction of an **Ensemble Stacking** approach using ResNet-50, EfficientNet-B4, and PVTv2-B2;
-- **Grad-CAM** activation maps to support result interpretation;
-- authentication, role-based access control, and integration across application modules.
+A web-based academic prototype for clinical management and AI-assisted analysis of gastrointestinal images.
 
-> Completed within the academic scope of an undergraduate thesis. It does not represent a production deployment or clinical validation.
+- Backend and data persistence with FastAPI and PostgreSQL.
+- Web interface with React and a containerized environment with Docker.
+- Authentication, role-based access control, and integration between application modules.
+- Integration of an experimental image classification approach with PyTorch and Grad-CAM for result interpretation.
 
-## Technologies
+The prototype was completed within the academic scope of an undergraduate thesis. It does not represent a production deployment or clinical validation.
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-</p>
+## Technologies and tools
 
-**Also used:** SQLAlchemy · Alembic · scikit-learn · OpenCV · pytest · Git/GitHub
+Technologies used in academic and personal projects:
+
+| Area | Technologies |
+| --- | --- |
+| Programming | Python, SQL, C, Java, PHP |
+| Backend | Django, FastAPI, REST APIs |
+| Databases | PostgreSQL, MySQL, SQLite |
+| Data and AI | Pandas, PyTorch, OpenCV, scikit-learn |
+| Engineering practices | Git, GitHub, pytest, Docker, CI |
+| Development environment | Linux, WSL, GitHub Codespaces |
+
+## Academic and research interests
+
+My academic experience includes computer vision applied to medical imaging. I am exploring research opportunities across computing, particularly artificial intelligence, computer vision, software engineering, and data-oriented systems, without committing to a specific research direction yet.
 
 ## Contact
 
